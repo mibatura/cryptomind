@@ -1,0 +1,15 @@
+{
+  "symbol": "SOLUSDT",
+  "model_name": "CatBoostClassifier",
+  "model_threshold": 0.4,
+  "display_down_threshold": 0.4,
+  "display_up_threshold": 0.6,
+  "threshold_source": "backtest_summary",
+  "iterations": 100,
+  "depth": 6,
+  "learning_rate": 0.05,
+  "loss_function": "Logloss",
+  "eval_metric": "F1",
+  "random_seed": 42,
+  "verbose": false
+}
